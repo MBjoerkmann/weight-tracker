@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v9.0",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v9.0": {
+      "WeightTrackerApp/1.0.0": {
+        "runtime": {
+          "WeightTrackerApp.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "WeightTrackerApp/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}
